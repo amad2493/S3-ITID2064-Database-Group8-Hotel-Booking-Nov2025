@@ -1,6 +1,6 @@
-# Hotel Booking System Portal (Sem 3, ITID2064 Group 8, Nov 2025)
+# Hotel Booking System Portal (Database, ITID2064, Sem 3, Group 8, Nov 2025)
 
-Group project demo built for **ITID2064** (Group 8) at **UNITAR International University**, completed in **November 2025**.
+Group project demo built for **Database (ITID2064)**, Semester 3, Group 8 at **UNITAR International University**, completed in **November 2025**.
 
 ## Contents
 
